@@ -1,0 +1,102 @@
+{
+  "SRD / XR": {
+    "title": "ARグラスによる屋内ナビゲーションの社会実装が加速",
+    "summary": "大型施設や駅構内での経路案内をARグラスで解決する動きが注目されています。視界に直接進むべきルートを重畳表示することで、複雑な施設内での迷子を解消し、観光体験や利便性を劇的に向上させる可能性が期待されています。",
+    "insight": "空間コンピューティングのUI/UXにおいて、現実空間とナビゲーションのシームレスな統合は今後重要なエンジニアリング領域となります。特に位置情報精度と遅延の少ないAR描画技術は、LBS（位置情報サービス）開発における次なる標準となるでしょう。",
+    "sourceUrl": "https://dxmagazine.jp/news/ytoda2651-28/",
+    "sourceName": "DXマガジン",
+    "originalImageUrl": "https://dxmagazine.jp/cp/wp-content/uploads/2026/11/ytodanews-72.jpg",
+    "originalImageArticleUrl": "https://dxmagazine.jp/news/ytoda2651-28/",
+    "displayDate": "2026-11-29"
+  },
+  "AI": {
+    "title": "数学・物理学を変えるAIの可能性",
+    "summary": "AIが数学の難問を解き、物理学の研究手法にも革新をもたらしつつある。数理科学の領域でAIが新たな発見のパートナーとなり、科学的探究のプロセスを劇的に加速させている状況が注目されている。",
+    "insight": "AIは単なる自動生成ツールを超え、公理系や法則の探索といった科学研究の抽象的思考を支援する段階に入っています。エンジニアとしては、従来のアルゴリズム開発に加え、AIが導き出す「論理的な推論プロセス」の妥当性をどう検証・解釈していくかが鍵となります。",
+    "sourceUrl": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
+    "sourceName": "The New York Times",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
+    "displayDate": "2026-11-29"
+  },
+  "SONY": {
+    "title": "ソニーα6700に非公式改造で6K撮影機能が解放",
+    "summary": "ソニーのミラーレスカメラ「α6700」において、ファームウェア等の非公式な改造により、本来サポートされていない6K30p撮影や2Kオープンゲート撮影、波形モニター表示が可能になるという報告が話題となっています。メーカー保証外の行為ですが、ハードウェアの潜在能力を引き出すハッキングとして注目されています。",
+    "insight": "ファームウェアの制限解除は、デバイスの限界性能を追求するエンジニアリングの観点で非常に興味深いトピックです。特に映像処理パイプラインの制約をソフトウェアレベルで回避する試みは、カメラデバイスにおけるOSやUI/UX開発のブラックボックス性に一石を投じる事例と言えます。",
+    "sourceUrl": "https://cameota.com/sony/53348.html",
+    "sourceName": "CAMEOTA.com",
+    "originalImageUrl": "https://cameota.com/wp-content/uploads/2026/11/a6700_1.jpg",
+    "originalImageArticleUrl": "https://cameota.com/sony/53348.html",
+    "displayDate": "2026-11-29"
+  },
+  "TCL": {
+    "title": "TCLの次世代NXTPAPER技術がCES賞を受賞",
+    "summary": "TCLの「P80 Ultra」が、AMOLEDディスプレイに反射防止技術「NXTPAPER」を統合した功績により、CES 2027イノベーション・アワードを受賞しました。高画質と目に優しい快適性を両立した次世代パネル技術として注目を集めています。",
+    "insight": "AMOLEDのような高コントラストパネルにハードウェアレベルの反射制御を組み込む技術は、長時間の画面注視が避けられないエンジニアのデスク環境を劇的に改善する可能性があります。ディスプレイのスペック競争が「輝度」から「視覚的快適性（眼精疲労軽減）」へとシフトしているトレンドが見て取れます。",
+    "sourceUrl": "https://www.kentertechhub.com/ces2027-tcl-p80-ultra-en/",
+    "sourceName": "K-EnterTech Hub",
+    "originalImageUrl": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/wgejur_202611190017.jpg",
+    "originalImageArticleUrl": "https://www.kentertechhub.com/ces2027-tcl-p80-ultra-en/",
+    "displayDate": "2026-11-29"
+  },
+  "Production Monitor": {
+    "title": "映像制作のAI学習と著作権：現場のリアルな課題",
+    "summary": "Avidが展開する映像制作現場での「AIによる学習」を巡る議論が再燃しています。2023年のハリウッドストライキの主要因でもあったこの問題は、2026年現在もギルド間交渉の中心であり、クリエイターの作品が勝手にAI学習に使用されることに対する透明性の確保が強く求められています。",
+    "insight": "AIモデルの学習データセットにおける著作権の帰属問題は、すべてのエンジニアが注視すべき倫理的課題です。技術スタックを構築する際は、APIや基盤モデルの利用規約だけでなく、データ収集の透明性（データ・ガバナンス）を考慮したアーキテクチャ設計が不可欠になります。",
+    "sourceUrl": "https://www.provideocoalition.com/avid-ready-to-edit-ready-to-play/",
+    "sourceName": "ProVideo Coalition",
+    "originalImageUrl": "https://www.provideocoalition.com/wp-content/uploads/Thumbnail-19.jpg",
+    "originalImageArticleUrl": "https://www.provideocoalition.com/avid-ready-to-edit-ready-to-play/",
+    "displayDate": "2026-11-29"
+  },
+  "TV": {
+    "title": "REGZAが4Kテレビ市場を席巻中",
+    "summary": "2026年11月末の最新データで、REGZAが4Kテレビ人気ランキングのTOP3を独占しました。市場で高いシェアと支持を獲得しており、最新の映像エンジンやAI技術が消費者の選定基準に強く影響していることが伺えます。",
+    "insight": "家電市場におけるREGZAの強さは、高度な画像処理アルゴリズムとAIによる画質最適化技術の成果と言えます。ソフトウェアエンジニアの視点では、ハードウェアの差別化が難しくなる中で、こうしたアルゴリズムによる付加価値創造がいかに重要かを学ぶ良い事例です。",
+    "sourceUrl": "https://www.bcnretail.com/ranking/research/detail/20261129_682154.html",
+    "sourceName": "BCN Retail",
+    "originalImageUrl": "https://www.bcnretail.com/files/topics/682154_ext_05_0.jpg",
+    "originalImageArticleUrl": "https://www.bcnretail.com/ranking/research/detail/20261129_682154.html",
+    "displayDate": "2026-11-29"
+  },
+  "Projector": {
+    "title": "ブラックフライデー：高性能4Kプロジェクターが大幅値下げ",
+    "summary": "ブラックフライデーおよびサイバーマンデー期間中、XGIMIやEpson、ViewSonicなどの主要メーカーによるハイエンド4Kレーザープロジェクターが軒並みセール対象となっています。一部モデルでは最大2,000ドルオフとなるなど、ホームシアター環境のアップグレードを検討するエンジニアにとって絶好の機会です。",
+    "insight": "最新のレーザー光源プロジェクターは、単なる映像出力デバイスではなく、高輝度と広色域を両立した計算機に近い光学デバイスへと進化しています。特にゲームモード搭載モデルが増えており、低遅延技術と高解像度の両立が今後のホームシアター構成の鍵となります。",
+    "sourceUrl": "https://www.pcmag.com/news/projector-deals-black-friday-2026-nov-28",
+    "sourceName": "PCMag",
+    "originalImageUrl": "https://i.pcmag.com/imagery/articles/05U8Bo4AewlPweiSq63oTdf-10.fit_lim.size_1200x630.v1795818170.png",
+    "originalImageArticleUrl": "https://www.pcmag.com/news/projector-deals-black-friday-2026-nov-28",
+    "displayDate": "2026-11-29"
+  },
+  "Gaming Monitor": {
+    "title": "ついにOLEDゲーミングモニターが破格に！BFセール概況",
+    "summary": "ブラックフライデーおよびサイバーマンデーのセールにおいて、240Hz駆動のOLEDゲーミングモニターが過去最安値圏となる269ドルから販売されるなど、高性能ディスプレイの価格破壊が進行しています。AlienwareやSamsungを含む主要メーカー製品が軒並み値引きされており、ゲーミング環境のアップグレードを検討する絶好の機会となっています。",
+    "insight": "OLEDパネルの量産効率向上と低価格化により、ゲーミングモニター市場では高リフレッシュレートモデルの普及が一気に加速しています。ハードウェアエンジニアとしては、応答速度の速いOLEDの特性を活かしたUI設計や、将来的な高解像度・高フレームレート表示への最適化がますます重要になります。",
+    "sourceUrl": "https://www.pcgamer.com/hardware/gaming-monitors/id-recommend-an-oled-to-any-gamer-and-this-1440p-240-hz-gaming-monitor-is-only-usd269-this-black-friday/",
+    "sourceName": "PC Gamer",
+    "originalImageUrl": "https://cdn.mos.cms.futurecdn.net/yriKF9wx7Bta7Z4s4zz3oi-1920-80.jpg",
+    "originalImageArticleUrl": "https://www.pcgamer.com/hardware/gaming-monitors/id-recommend-an-oled-to-any-gamer-and-this-1440p-240-hz-gaming-monitor-is-only-usd269-this-black-friday/",
+    "displayDate": "2026-11-29"
+  },
+  "LED Wall Display": {
+    "title": "次世代ディスプレイ技術「WICOP Pixel」の衝撃",
+    "summary": "Seoul Semiconductorが発表した「WICOP Pixel」は、従来のLCDバックライトを廃し、RGBチップを数十マイクロメートル単位で配置するパッケージフリー技術です。これにより、OLEDを超える画質とDCI-P3色域100%を実現しました。",
+    "insight": "パッケージレスで極小ピッチを実現するこの技術は、MicroLEDの製造プロセスにおけるコストと実装難易度を大幅に改善する可能性があります。高精細かつ省電力なディスプレイ開発を志向するエンジニアにとって、LCDの寿命を延ばすこの破壊的アプローチは注視すべきです。",
+    "sourceUrl": "//www.ledinside.com/news/2026/11/2026_11_26_05",
+    "sourceName": "LEDinside",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "//www.ledinside.com/news/2026/11/2026_11_26_05",
+    "displayDate": "2026-11-29"
+  },
+  "Camera Control": {
+    "title": "Sony Alphaカメラを全機種拡張？注目のリバースエンジニアリング・プロジェクト",
+    "summary": "Sonyのカメラをリバースエンジニアリングし、カスタム機能を追加するGitHubプロジェクト「Bionz X Research」が注目を集めています。全機種対応を目指し、ファームウェアのモジュール化と機能拡張を試みる、エンジニア心をくすぐる取り組みです。",
+    "insight": "メーカー製クローズド環境において、ファームウェアの解析による非公式な機能拡張は非常に興味深い技術的挑戦です。特定のハードウェア制限を超えてどのような機能が実装可能になるのか、コミュニティ主導のハック技術の発展は今後も追う価値があります。",
+    "sourceUrl": "https://www.sonyalpharumors.com/this-sony-vibecoding-project-aims-to-support-all-alpha-cameras-with-new-features/",
+    "sourceName": "sonyalpharumors",
+    "originalImageUrl": "https://www.sonyalpharumors.com/wp-content/uploads/2026/11/Screenshot-2026-11-27-at-20.07.45.png",
+    "originalImageArticleUrl": "https://www.sonyalpharumors.com/this-sony-vibecoding-project-aims-to-support-all-alpha-cameras-with-new-features/",
+    "displayDate": "2026-11-29"
+  }
+}
