@@ -1,0 +1,102 @@
+{
+  "AI": {
+    "title": "2027年のコンタクトセンター：AIエージェントの動向",
+    "summary": "2027年に向けたコンタクトセンターの変革が予測されています。特にAIエージェントの自律的な対応や、既存の複雑なシステムとの連携技術が重要視されており、単なるチャットボットから、業務プロセスを横断的に完結させる「エージェント型」への進化が急速に進む見込みです。",
+    "insight": "エンジニアとしては、UI/UXだけでなく、LLMと社内基幹システムを如何にセキュアかつ低レイテンシで繋ぐかという『オーケストレーション』の設計が最大の課題となります。マルチエージェント環境におけるワークフローの堅牢性や、各エージェント間のコンテキスト共有をどう実装するかが差別化の鍵となるでしょう。",
+    "sourceUrl": "https://enterprisezine.jp/article/detail/25596",
+    "sourceName": "EnterpriseZine",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "https://enterprisezine.jp/article/detail/25596",
+    "displayDate": "2026-11-30"
+  },
+  "SRD / XR": {
+    "title": "KDDI、フィジカルAI向けエゴセントリックデータ収集ツールを公開へ",
+    "summary": "KDDIテクノロジーが「XR Kaigi 2026」にて、フィジカルAI（実空間で動作するAI）の学習に不可欠なエゴセントリック（一人称視点）データの収集を効率化する新しいツールを展示予定です。",
+    "insight": "エゴセントリックデータはロボティクスや空間コンピューティングAIの学習において非常に重要です。このツールによるデータ収集の民主化は、AI開発におけるデータパイプラインの構築に大きな影響を与える可能性があります。",
+    "sourceUrl": "https://robotstart.info/article/2026/11/30/382681.html",
+    "sourceName": "ロボスタ",
+    "originalImageUrl": "https://robotstart.info/imgs/ogp_f/109982.jpg",
+    "originalImageArticleUrl": "https://robotstart.info/article/2026/11/30/382681.html",
+    "displayDate": "2026-11-30"
+  },
+  "TV": {
+    "title": "第38回フジテレビヤングシナリオ大賞決定",
+    "summary": "1,620件の応募から、飯塚耕一氏の「お前を絶対逃さない」が大賞に選ばれました。新人脚本家の登竜門として知られ、若手クリエイターの才能発掘の場となっています。",
+    "insight": "AI時代において、ストーリーテリングや脚本の構造設計は人間による創造性が最も価値を発揮する領域の一つです。若手の脚本術を分析することは、AIを用いたプロンプトエンジニアリングにおける「文脈構築」や「感情設計」の技術向上にも参考になります。",
+    "sourceUrl": "https://www.fujitv.co.jp/fujitv/news/20261189.html",
+    "sourceName": "フジテレビ",
+    "originalImageUrl": "https://www.fujitv.co.jp/fujitv/news/photo/t20261189.jpg",
+    "originalImageArticleUrl": "https://www.fujitv.co.jp/fujitv/news/20261189.html",
+    "displayDate": "2026-11-30"
+  },
+  "SONY": {
+    "title": "ソニー、2027年1月にハイエンドαを発表か",
+    "summary": "ソニーが2027年1月に新しいハイエンド「α」シリーズを発表するとの噂が浮上しています。複数のソースから情報が確認されており、動画撮影に特化した「α7S IV」などの登場が期待され、カメラ市場やクリエイターの間で大きな注目を集めています。",
+    "insight": "高性能カメラの進化は、高解像度データ処理や低遅延な映像伝送など、組み込みシステムや画像処理アルゴリズムの技術革新を牽引します。特にハイエンドモデルでは、AI処理チップの実装や高効率な冷却設計が鍵となり、ハードウェアとソフトウェアの統合的なエンジニアリング能力が試されます。",
+    "sourceUrl": "https://cameota.com/sony/53365.html",
+    "sourceName": "CAMEOTA.com",
+    "originalImageUrl": "https://cameota.com/wp-content/uploads/2026/11/sony-5.jpg",
+    "originalImageArticleUrl": "https://cameota.com/sony/53365.html",
+    "displayDate": "2026-11-30"
+  },
+  "Production Monitor": {
+    "title": "映像制作の未来：デヴィッド・フィンチャーとAIの活用",
+    "summary": "巨匠デヴィッド・フィンチャー監督が、自身の作品におけるAI活用を明かしました。リップシンクの修正やデエイジングだけでなく、将来的にマスターショットからあらゆるアングルをAIで生成するワークフローの可能性を示唆しており、制作の概念が大きく変わろうとしています。",
+    "insight": "AIが単なる補助ツールを超え、撮影後の編集プロセスやマルチアングル生成という工程自体を再定義する段階に来ています。ソフトウェアエンジニアとしては、コンテンツ制作のパイプラインに生成AIを統合する際の、非破壊編集と品質保証のあり方を考える好例と言えるでしょう。",
+    "sourceUrl": "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/",
+    "sourceName": "CineD",
+    "originalImageUrl": "https://www.cined.com/content/uploads/2026/11/david-fincher-ai-cliff-booth-featured-300x169.jpg",
+    "originalImageArticleUrl": "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/",
+    "displayDate": "2026-11-30"
+  },
+  "TCL": {
+    "title": "TCL CSOTが語る：LCDとOLEDの共存戦略",
+    "summary": "TCL傘下のディスプレイ大手CSOTは、OLEDの台頭にもかかわらず、LCD技術が今後も市場で重要な役割を果たすと主張しています。高効率な製造ラインへの投資を続け、多様なディスプレイニーズに応える戦略を明らかにしました。",
+    "insight": "高コントラストのMini LED技術の進化により、LCDはコスト効率と画面サイズの面でOLEDに対して強力な競争力を維持しています。エンジニアとしては、単なるパネル性能だけでなく、エコシステムや製造コストにおける最適解が今後の採用トレンドを左右する点に注目すべきです。",
+    "sourceUrl": "https://www.notebookcheck.net/TCL-CSOT-s-Mingzhong-Zhou-shares-why-OLED-isn-t-killing-LCD-anytime-soon-and-what-s-next-for-displays.1462802.0.html",
+    "sourceName": "Notebookcheck",
+    "originalImageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Mingzhong-Zhou-TCL-CSOT.jpg",
+    "originalImageArticleUrl": "https://www.notebookcheck.net/TCL-CSOT-s-Mingzhong-Zhou-shares-why-OLED-isn-t-killing-LCD-anytime-soon-and-what-s-next-for-displays.1462802.0.html",
+    "displayDate": "2026-11-30"
+  },
+  "LED Wall Display": {
+    "title": "ARグラス市場が2026年に急拡大、AI統合が鍵",
+    "summary": "TrendForceの最新分析によると、ARグラスの年間出荷台数が2026年に131万台を突破し、前年比118.2%の成長が見込まれています。AIエコシステムとの統合や製品の差別化が市場成長を牽引しており、2030年には3,200万台規模への拡大が予測されています。",
+    "insight": "近接ディスプレイ技術において、AIとのシステムレベルでの統合最適化がデバイスの価値を決定づけるフェーズに入っています。エッジAI処理と低遅延な表示制御の両立は、今後のディスプレイ開発における主要なエンジニアリング課題となるでしょう。",
+    "sourceUrl": "https://www.ttgmice.com/2026/11/30/from-planning-to-seamless-delivery-elevate-your-next-mice-event-at-marriott-thailand-hotels/",
+    "sourceName": "LEDinside",
+    "originalImageUrl": "https://ttgmice.2017.ttgasia.com/wp-content/uploads/sites/3/2026/10/Queens-Park-71-Lobby-facing-siam-tea-room.jpg",
+    "originalImageArticleUrl": "https://www.ttgmice.com/2026/11/30/from-planning-to-seamless-delivery-elevate-your-next-mice-event-at-marriott-thailand-hotels/",
+    "displayDate": "2026-11-30"
+  },
+  "Projector": {
+    "title": "Amazonブラックフライデー：Ankerプロジェクター等が最大40％OFF",
+    "summary": "Amazonブラックフライデーが本番を迎え、Ankerのプロジェクターが最大40%OFFとなるセールが実施されています。その他、オーディオ機器や周辺機器も大幅値下げされており、ホームシアター環境構築を検討する絶好のチャンスとなっています。",
+    "insight": "家電や周辺機器のセールは、エンジニアの作業環境（デスクセットアップ）をアップデートする良い機会です。特にプロジェクターや音響機器は、単なる趣味を超えて集中力やリフレッシュの質を左右する環境投資として検討する価値があります。",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GWk5MRWRGb19CS0RuQXJ0Zk1YdkFuMEdRQ3UxR3VCMmJ3My0zZERMcDAxanF1aWVBSWtJOHZ1amQtTDlrLVYybVRoUHNLeFR6MHpEaDlLMlJRdw?oc=5",
+    "sourceName": "電撃オンライン",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GWk5MRWRGb19CS0RuQXJ0Zk1YdkFuMEdRQ3UxR3VCMmJ3My0zZERMcDAxanF1aWVBSWtJOHZ1amQtTDlrLVYybVRoUHNLeFR6MHpEaDlLMlJRdw?oc=5",
+    "displayDate": "2026-11-30"
+  },
+  "Camera Control": {
+    "title": "Sonyが12月2日にソフトウェア関連の発表か",
+    "summary": "Sonyが12月2日に写真関連のソフトウェアに関する発表を行う可能性があるという噂が浮上しています。ファームウェアアップデートの可能性も示唆されており、カメラの制御や機能拡張に関わる技術者にとって注目されるニュースです。",
+    "insight": "カメラの付加価値がハードウェアからソフトウェア・エコシステムへシフトする中、メーカーによるファームウェア戦略はUXに直結します。API公開やSDK提供など、開発者がカメラをどう制御・拡張できるのか、今後の動向を注視すべきでしょう。",
+    "sourceUrl": "https://www.sonyalpharumors.com/one-source-claims-sony-will-announce-some-kind-of-new-software-related-news-on-december-2/",
+    "sourceName": "sonyalpharumors",
+    "originalImageUrl": "https://www.sonyalpharumors.com/wp-content/uploads/2025/09/SonyAlpha.jpg",
+    "originalImageArticleUrl": "https://www.sonyalpharumors.com/one-source-claims-sony-will-announce-some-kind-of-new-software-related-news-on-december-2/",
+    "displayDate": "2026-11-30"
+  },
+  "Gaming Monitor": {
+    "title": "MSIの4K/144Hzモニターが約2万円引き！",
+    "summary": "Amazonのブラックフライデーセールにて、MSIの27型ゲーミングモニター「MAG 275UPD E14」が過去価格から1万9,000円引きの3万9,800円で販売中。4K解像度と144Hzリフレッシュレートを備えた高コスパモデルとして注目です。",
+    "insight": "4K/144Hzのスペックが3万円台まで下がっており、エンジニアの作業環境構築や検証用モニターとしても非常に導入しやすい価格帯になっています。マルチモニター環境を検討している方は、このセール期間中にスペックと価格のバランスを再評価してみる良いタイミングです。",
+    "sourceUrl": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160378.html",
+    "sourceName": "PC Watch",
+    "originalImageUrl": "https://pc.watch.impress.co.jp/img/pcw/list/2160/378/1.jpg",
+    "originalImageArticleUrl": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160378.html",
+    "displayDate": "2026-11-30"
+  }
+}
