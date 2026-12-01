@@ -1,0 +1,102 @@
+{
+  "SRD / XR": {
+    "title": "VRゲームとRobloxの境界線：開発最前線からの示唆",
+    "summary": "一見異なる領域に思えるVRゲームとRobloxだが、実は開発手法やユーザー体験において共通点が多く、近似した領域であることが明らかになった。最前線で活躍するクリエイターへの取材から、両者のプラットフォーム間での開発のシナジーと未来を探る。",
+    "insight": "Robloxの急成長とVRゲームの知見が交差することで、ユーザー生成コンテンツ（UGC）と没入型体験の統合が加速しています。エンジニアとしては、特定のプラットフォームに依存しない「空間的なインタラクション」の設計手法を再定義する時期に来ていると言えるでしょう。",
+    "sourceUrl": "https://www.moguravr.com/moze-mydearest-roblox-interview/",
+    "sourceName": "Mogura VR",
+    "originalImageUrl": "https://assets.moguravr.com/uploads/2026/12/85a308cda6972a86ae86c8d24d7ac402-kix.one58pewlq14-300x161.webp",
+    "originalImageArticleUrl": "https://www.moguravr.com/moze-mydearest-roblox-interview/",
+    "displayDate": "2026-12-01"
+  },
+  "AI": {
+    "title": "AI歌手がK-POPで1位を獲得：創造性の未来と課題",
+    "summary": "AIが生成した楽曲が韓国の音楽番組でランキング1位を記録し、音楽業界に大きな衝撃を与えています。プロデューサーやアーティストの間では、AIの利便性に対する期待の一方で、権利やアイデンティティに関する戸惑いの声も上がっており、クリエイティブ領域におけるAI活用の是非が議論されています。",
+    "insight": "生成AIの進化により、コンテンツ制作の民主化が進む一方で、アーティストの独自性や著作権の定義が再考を迫られています。エンジニアとしては、AIモデルの出力に対する法的・倫理的なガードレールの実装や、人間とAIの協調プロセスをどう設計すべきかが今後重要な技術課題となります。",
+    "sourceUrl": "https://news.yahoo.co.jp/articles/89090b894839e7096295436f548ad2b5742269c5",
+    "sourceName": "Yahoo!ニュース",
+    "originalImageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261201-07340157-jnn-000-3-view.jpg?exp=10800",
+    "originalImageArticleUrl": "https://news.yahoo.co.jp/articles/89090b894839e7096295436f548ad2b5742269c5",
+    "displayDate": "2026-12-01"
+  },
+  "Gaming Monitor": {
+    "title": "名作TCG「モンコレ」がLCGで復活！",
+    "summary": "1997年誕生のTCG「モンスター・コレクション」が、内容固定の買い切り型カードゲーム（LCG）として再構築され、クラウドファンディングを開始しました。ランダム性を廃し、戦略的な対戦に特化したモデルへの転換が注目されています。",
+    "insight": "TCGからLCGへの移行は、デジタルおよび物理ゲーム両方でビジネスモデルの再評価が進んでいる良い例です。開発者視点では、ガチャによる収益化依存からの脱却と、固定コンテンツによるバランス調整の難易度低下が、長期的なユーザー維持にどう寄与するか分析の価値があります。",
+    "sourceUrl": "https://www.4gamer.net/games/133/G013304/20261201056/",
+    "sourceName": "4Gamer.net",
+    "originalImageUrl": "https://www.4gamer.net/games/133/G013304/20261201056/SS/001.jpg",
+    "originalImageArticleUrl": "https://www.4gamer.net/games/133/G013304/20261201056/",
+    "displayDate": "2026-12-01"
+  },
+  "TCL": {
+    "title": "TCLの最新モニター「27R73Q」が示すハイエンドの進化",
+    "summary": "TCLの27インチWQHDモニター「27R73Q」が注目を集めています。Fast HVAパネルとMini LEDバックライトを組み合わせ、高いコントラスト比と応答速度を実現。ゲーミングからHDRコンテンツまでこなす、コストパフォーマンスに優れたハイエンドモデルとして話題です。",
+    "insight": "Fast HVAとMini LEDの組み合わせは、従来のIPSやVAパネルの弱点を補い、特に暗部表現と応答速度の両立というエンジニアが求めるディスプレイ性能を一段引き上げています。高画質と高リフレッシュレートが低価格化しているトレンドは、開発環境のアップグレードを検討する上で見逃せません。",
+    "sourceUrl": "https://chimolog.co/tcl-27r73q/",
+    "sourceName": "ちもろぐ",
+    "originalImageUrl": "https://chimolog.co/wp-content/uploads/2026/12/tcl-27r73q-600.webp",
+    "originalImageArticleUrl": "https://chimolog.co/tcl-27r73q/",
+    "displayDate": "2026-12-01"
+  },
+  "SONY": {
+    "title": "ソニーが12月2日に写真関連ソフトウェアを発表か",
+    "summary": "12月2日にソニーが写真撮影に関連する新しいソフトウェアを発表するとの噂が流れています。ファームウェアアップデートの可能性も示唆されており、既存のカメラシステムの機能拡張や利便性向上に注目が集まっています。",
+    "insight": "カメラの価値がハードウェアの性能から、ソフトウェアによる画質処理やワークフロー統合へシフトしているトレンドを象徴しています。ファームウェアアップデートは製品のライフサイクルを延ばし、ユーザー体験を継続的に改善する重要なエンジニアリング戦略です。",
+    "sourceUrl": "https://cameota.com/sony/53411.html",
+    "sourceName": "CAMEOTA.com",
+    "originalImageUrl": "https://cameota.com/wp-content/uploads/2026/11/sony-6.jpg",
+    "originalImageArticleUrl": "https://cameota.com/sony/53411.html",
+    "displayDate": "2026-12-01"
+  },
+  "TV": {
+    "title": "Fire TV×TVerでギフト券が当たるキャンペーン開始",
+    "summary": "TVerはAmazon Fire TVシリーズでTVerにログインし、対象のバラエティ番組を3番組視聴したユーザーを対象に、Amazonギフトカードが当たるキャンペーンを開始しました。コネクテッドTV環境での視聴体験向上を狙った施策です。",
+    "insight": "コネクテッドTV（CTV）市場の成長に伴い、アプリログインを促すゲーミフィケーション施策はMAU向上に直結する重要な戦略です。エンジニア視点では、テレビデバイスにおけるログインフローの簡略化（QRコード利用など）とセッション維持のUX設計が、継続率を高める鍵となります。",
+    "sourceUrl": "https://tver.co.jp/news/tver_campaign_1201",
+    "sourceName": "株式会社TVer",
+    "originalImageUrl": "https://storage.googleapis.com/studio-design-asset-files/projects/bXqze8YZOD/s-1920x1080_v-frms_webp_0034a784-1324-4f92-94c1-47faa3c7f628.jpg",
+    "originalImageArticleUrl": "https://tver.co.jp/news/tver_campaign_1201",
+    "displayDate": "2026-12-01"
+  },
+  "LED Wall Display": {
+    "title": "エレベーターで運べる！ViewSonicの折りたたみ式136インチLEDウォール",
+    "summary": "ViewSonicが発表した第4世代の136インチLEDディスプレイは、折りたたみ可能な革新的な設計を採用。従来、大型ディスプレイの設置の障壁となっていた「エレベーターのサイズ制限」を克服し、導入のハードルを劇的に下げています。",
+    "insight": "大型LEDウォールの物理的な輸送サイズを最適化する設計は、現場実装における物流コストと設置の複雑さを解消する重要なエンジニアリングの進歩です。モジュール化と可搬性の両立は、今後のデジタルサイネージ設置における標準的なアプローチとして注目されます。",
+    "sourceUrl": "https://www.marketscale.com/industries/pro-av/viewsonics-fourth-generation-136-inch-led-wall-folds-to-fit-most-elevators",
+    "sourceName": "MarketScale",
+    "originalImageUrl": "https://res.cloudinary.com/marketscalecms/image/upload/f_auto,q_auto/v1/payload/media/news-cover-viewsonics-fourth-generation-136-inch-led-wall-folds-77071c6f-8c49-46da-8627-a847b9ef6dc2?_a=BAMAABiw0",
+    "originalImageArticleUrl": "https://www.marketscale.com/industries/pro-av/viewsonics-fourth-generation-136-inch-led-wall-folds-to-fit-most-elevators",
+    "displayDate": "2026-12-01"
+  },
+  "Projector": {
+    "title": "JVC、8K対応業務用D-ILAプロジェクターを発表",
+    "summary": "JVCは、8K解像度に対応した業務用D-ILAプロジェクター「DLA-VS7000」を来春発売する。文化施設やプラネタリウムなど、高精細な映像表現が求められる業務用途に特化したモデルで、同社独自のD-ILAデバイスによる圧倒的なコントラストと解像度が特徴です。",
+    "insight": "8Kプロジェクションは高度な映像処理技術と膨大な帯域幅を必要とするため、信号処理パイプラインの最適化が重要な技術課題となります。LSIの熱設計や高解像度映像のレンダリング技術など、ハードウェアエンジニアリングの最前線として非常に興味深いトピックです。",
+    "sourceUrl": "https://online.stereosound.co.jp/_amp/_ct/17879481",
+    "sourceName": "Stereo Sound ONLINE",
+    "originalImageUrl": "https://d1uzk9o9cg136f.cloudfront.net/f/16783364/rc/2026/12/01/d0f0847b331586f88567464a7b01a814833a2171_large.jpg#lz:xlarge",
+    "originalImageArticleUrl": "https://online.stereosound.co.jp/_amp/_ct/17879481",
+    "displayDate": "2026-12-01"
+  },
+  "Production Monitor": {
+    "title": "撮影データを直感的に表示：cmotion cLink",
+    "summary": "cmotion社が発表した「cLink」は、同社のレンズ制御システムcPROから取得したフォーカスやズーム等のデータを、SmallHD製モニター上にカスタマイズ可能なオーバーレイとして表示できるデバイスです。ライセンス不要のプラグアンドプレイ方式で、撮影現場での視線移動を減らし、効率的なフォーカスワークを支援します。",
+    "insight": "限られたハードウェア間でリアルタイムのメタデータを統合・表示する仕組みは、エッジコンピューティングやUIデザインの観点から興味深いです。専用ライセンスを不要とした点は、導入障壁を下げてエコシステムの拡大を狙うソフトウェアビジネスモデルとしても参考になります。",
+    "sourceUrl": "https://www.cined.com/cmotion-clink-cpro-lens-data-overlay-smallhd-monitors/",
+    "sourceName": "CineD",
+    "originalImageUrl": "https://www.cined.com/content/uploads/2026/12/cmotion-clink-featured-centered-300x169.jpg",
+    "originalImageArticleUrl": "https://www.cined.com/cmotion-clink-cpro-lens-data-overlay-smallhd-monitors/",
+    "displayDate": "2026-12-01"
+  },
+  "Camera Control": {
+    "title": "Sonyカメラのハックが進化中、OpenGate撮影が可能に",
+    "summary": "GitHubプロジェクトにより、Sony A6700やFX30でメーカー公式仕様を超えるOpenGate撮影（センサー全面活用）が可能になっています。RAM上にパッチを展開する手法で、再起動時にリセットされる安全な運用が特徴です。",
+    "insight": "カメラのファームウェアをハックし、限定的なメモリアクセスで機能を拡張するアプローチは、埋め込みシステムのリバースエンジニアリングとして非常に興味深いです。V60カードで高ビットレート撮影を実現する挙動は、制約下での最適化の好例といえます。",
+    "sourceUrl": "https://www.sonyalpharumors.com/camera-hacks-news-sony-fx30-records-5-7k-open-gate-and-sony-fx2-reaches-6-5k-at-25p/",
+    "sourceName": "sonyalpharumors",
+    "originalImageUrl": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-06.34.18.png",
+    "originalImageArticleUrl": "https://www.sonyalpharumors.com/camera-hacks-news-sony-fx30-records-5-7k-open-gate-and-sony-fx2-reaches-6-5k-at-25p/",
+    "displayDate": "2026-12-01"
+  }
+}
