@@ -1,0 +1,102 @@
+{
+  "AI": {
+    "title": "メディア業界に激震、AIによるWebトラフィック変化でリストラ加速",
+    "summary": "Business Insiderが全スタッフの約25%を削減すると発表しました。AI技術の進化によりWebトラフィックの構造が劇的に変化し、従来のビジネスモデルが維持困難になっていることが背景にあります。AIが既存の収益基盤を揺るがす深刻な事例として注目を集めています。",
+    "insight": "AI生成コンテンツやAI検索によるトラフィックの変容は、オウンドメディアのSEO戦略を根底から覆しています。エンジニアとしては、単なるアクセス数頼みのシステム開発から、AI時代に適したユーザー体験や価値提供へアーキテクチャを見直す必要があるでしょう。",
+    "sourceUrl": "https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/",
+    "sourceName": "Reuters",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/",
+    "displayDate": "2026-12-03"
+  },
+  "Gaming Monitor": {
+    "title": "2027年ゲーミングモニター市場の展望と技術トレンド",
+    "summary": "2027年に向けたゲーミングモニター市場では、OLED（有機EL）のさらなる進化に加え、コスト効率を高めた新しい製造技術の導入が注目されています。高精細な5KパネルやMini LEDによる緻密な調光ゾーン制御など、ハイエンド機で培われた技術の市場普及が期待されます。",
+    "insight": "高リフレッシュレートと解像度の両立には、パネル制御アルゴリズムの最適化や排熱設計が重要であり、ハードウェア実装の高度化が伺えます。エンジニア視点では、単なるハードウェアスペックの向上だけでなく、製造コスト低減に向けた量産プロセス革新の動向が、今後のデバイス普及価格を決定づける鍵となります。",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejdSdTA2djE1dW9mLU1HOGF6eXphQ051Snh1QWZ2RXA4U3UzSDdHLXYzWU8tWFV0V0h3a2Y2aE0yQTNfRnVuU25aNFllZldwQ0txemNzZGc4aGRUVnZUaUw5LVBDcW5sWHU1ZkhaVkZwdmZoOElENGNFS0JfWjVtUWVBZFZIRFJrWkxERjNn?oc=5",
+    "sourceName": "Yahoo Tech",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejdSdTA2djE1dW9mLU1HOGF6eXphQ051Snh1QWZ2RXA4U3UzSDdHLXYzWU8tWFV0V0h3a2Y2aE0yQTNfRnVuU25aNFllZldwQ0txemNzZGc4aGRUVnZUaUw5LVBDcW5sWHU1ZkhaVkZwdmZoOElENGNFS0JfWjVtUWVBZFZIRFJrWkxERjNn?oc=5",
+    "displayDate": "2026-12-03"
+  },
+  "SRD / XR": {
+    "title": "PICOの新型MR機「Space Pro」発表、重量264gで8K相当を実現",
+    "summary": "PICOが新型MRヘッドセット「PICO Space Pro」を発表しました。重量わずか264gという圧倒的な軽さを実現しながら、Vision Proに匹敵する両目8K相当の高画質を提供します。ByteDanceのAIハードウェア戦略の中核として、利便性と没入感の両立に挑む注目製品です。",
+    "insight": "MRデバイスにおける長時間の装着負荷（重量）がUXの最大のボトルネックであり、軽量化は普及に向けた重要なエンジニアリングの指標です。高解像度化と軽量化を両立させる光学系および熱設計の進化は、今後のXRハードウェア開発の主要なベンチマークとなるでしょう。",
+    "sourceUrl": "https://www.moguravr.com/pico-space-pro-announcement/",
+    "sourceName": "Mogura VR",
+    "originalImageUrl": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/synth-riders-key-art.png",
+    "originalImageArticleUrl": "https://www.uploadvr.com/more-layoffs-at-synth-riders-developer-kluge-interactive/",
+    "displayDate": "2026-12-03"
+  },
+  "SONY": {
+    "title": "ソニー「Camera Verify」が一般開放、C2PA規格による真贋証明",
+    "summary": "ソニーはこれまで報道機関向けに提供していた写真の真贋証明技術「Camera Verify」を、一般のフォトグラファー向けにもサブスクリプション形式で開放しました。C2PA（Content Authenticity Initiative）規格に基づき、撮影データにデジタル署名を付与することで、画像が改ざんされていないことを証明します。",
+    "insight": "AI生成画像の普及に伴い、コンテンツの来歴証明（Provenance）はエンジニアリングの最重要課題の一つです。C2PAのようなオープン規格の実装がカメラメーカー側で標準化されることで、信頼性を保証するパイプライン構築が今後より重要になるでしょう。",
+    "sourceUrl": "https://tech.yahoo.com/cameras/articles/sony-expands-camera-verify-beyond-164610555.html",
+    "sourceName": "Yahoo Tech",
+    "originalImageUrl": "https://s.yimg.com/lo/mysterio/api/f91029232ed51be8591ea7ed8ed3fbedeeefb5339de18effa23ed4e85c787838/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpreview_articles_177%2Fd41c62fb00985576df277d26986afdd9.jpg",
+    "originalImageArticleUrl": "https://tech.yahoo.com/cameras/articles/sony-expands-camera-verify-beyond-164610555.html",
+    "displayDate": "2026-12-03"
+  },
+  "TCL": {
+    "title": "TCLの高性能Mini LED TVがブラックフライデーで大幅値引き",
+    "summary": "Amazonのブラックフライデー・サイバーマンデーセールにおいて、TCLの65インチおよび98インチMini LED TV（QM8Lシリーズ）が大幅に値下げされています。144Hzリフレッシュレート対応など、ゲーミング用途にも適した高コスパモデルが市場で注目を集めています。",
+    "insight": "144Hzの高速リフレッシュレート対応モデルが1,000ドル以下に投入されており、大型ディスプレイの価格破壊が加速しています。PCエンジニアの作業環境や高画質ゲーミングのメインモニターとして、Mini LED技術の普及が価格面からさらに進むでしょう。",
+    "sourceUrl": "https://www.pcguide.com/deals/tcl-65-inch-qm8l-sqd-mini-led-tv-drops-under-1000-amazon-black-friday/",
+    "sourceName": "PC Guide",
+    "originalImageUrl": "https://www.pcguide.com/wp-content/uploads/2026/11/tcl-65-qm8l-black-friday-deal.jpg",
+    "originalImageArticleUrl": "https://www.pcguide.com/deals/tcl-65-inch-qm8l-sqd-mini-led-tv-drops-under-1000-amazon-black-friday/",
+    "displayDate": "2026-12-03"
+  },
+  "Projector": {
+    "title": "JVC、7,000ルーメンの8Kレーザープロジェクターを発表",
+    "summary": "JVCは、プラネタリウムなどの業務用市場をターゲットにした8Kレーザープロジェクター「DLA-VS7000」を発表しました。7,000ルーメンの高輝度と40,000時間の長寿命を実現しており、業務用AV技術の進化を示すニュースです。",
+    "insight": "D-ILAデバイスの進化により、8K解像度と高輝度・長寿命を両立するレーザー光源技術は、高精細なシミュレーションや没入型環境における新たな標準になりつつあります。高解像度化に伴う信号処理負荷の軽減と、熱設計の最適化が今後の業務用ディスプレイ開発の鍵となります。",
+    "sourceUrl": "https://www.notebookcheck.net/Japanese-brand-announces-8K-laser-projector-with-7-000-lumens-and-40-000-hour-lifespan.1465250.0.html",
+    "sourceName": "Notebookcheck",
+    "originalImageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/JVC-projector.png",
+    "originalImageArticleUrl": "https://www.notebookcheck.net/Japanese-brand-announces-8K-laser-projector-with-7-000-lumens-and-40-000-hour-lifespan.1465250.0.html",
+    "displayDate": "2026-12-03"
+  },
+  "Production Monitor": {
+    "title": "DaVinci Resolve 21.2.1で2,048オーディオバス対応",
+    "summary": "DaVinci Resolve 21.2.1がリリースされました。今回のアップデートの注目点は、オーディオバス数が最大2,048チャンネルに拡張されたことです。さらに、Ambisonicマイクのサポートや、Panasonic V-Log/V-Gamut（RW2）の読み込み対応、AIアシスタント機能の拡張などが含まれています。",
+    "insight": "オーディオバスのチャンネル数が大幅に引き上げられたことは、大規模なサラウンド制作や複雑な音響設計を行うエンジニアにとって、ミキシング柔軟性の観点で大きな改善です。また、Ambisonic（空間オーディオ）への対応強化は、今後メタバースやVRコンテンツ制作において重要な技術スタックとなるでしょう。",
+    "sourceUrl": "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/",
+    "sourceName": "CineD",
+    "originalImageUrl": "https://www.cined.com/content/uploads/2026/12/davinci-resolve-21-2-1-fairlight-3d-panner-featured-300x169.jpg",
+    "originalImageArticleUrl": "https://www.cined.com/davinci-resolve-21-2-1-released-ambisonic-microphone-support-2048-audio-buses-panasonic-v-log-rw2/",
+    "displayDate": "2026-12-03"
+  },
+  "TV": {
+    "title": "TVerとSMNが連携！TV視聴データ活用で広告配信が進化",
+    "summary": "TVerとSMNが連携し、地上波テレビの視聴データを活用した広告配信メニュー「TV×TVerクロスターゲティング」の提供を開始。リアルタイム放送とネット動画配信の境界を越えた精度の高いターゲット広告が実現します。",
+    "insight": "テレビとデジタルを横断した視聴データ分析は、広告効果の可視化と最適化の新たなスタンダードになりつつあります。エンジニア視点では、断片化されたユーザー行動データをどのように統合・推論し、リアルタイムで広告配信へフィードバックさせるかというデータパイプラインの構築に技術的な妙味があります。",
+    "sourceUrl": "https://digitalpr.jp/r/149757",
+    "sourceName": "Digital PR Platform",
+    "originalImageUrl": "https://digitalpr.jp/simg/2666/149757/715_400_202611301520346b0d15b2adece.jpg",
+    "originalImageArticleUrl": "https://digitalpr.jp/r/149757",
+    "displayDate": "2026-12-03"
+  },
+  "LED Wall Display": {
+    "title": "Unilumin、アジア最高解像度の16K LEDドームを公開",
+    "summary": "Uniluminは深セン本社にて、直径27メートル、アジア最高解像度を誇る「16Kクラス」の音響透過型LEDドームを公開しました。この施設はLEDディスプレイ技術に加え、プロフェッショナルな音響システム、インテリジェント制御、7Dモーションシートを統合したフルスタックの没入型体験ソリューションとなっています。",
+    "insight": "物理的なディスプレイ解像度と空間音響の統合は、今後の高没入型VR/XR施設開発における重要なベンチマークとなります。ハードウェア制御とコンテンツ同期のレイテンシ管理が、大規模ドーム環境での体験品質を左右する鍵となるでしょう。",
+    "sourceUrl": "//www.ledinside.com/news/2026/12/2026_12_02_02",
+    "sourceName": "LEDinside",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "//www.ledinside.com/news/2026/12/2026_12_02_02",
+    "displayDate": "2026-12-03"
+  },
+  "Camera Control": {
+    "title": "Sony、写真の真正性を証明する「Camera Verify」を一般開放",
+    "summary": "Sonyは、撮影された写真が改ざんされていないかを証明する「Camera Verify」を、報道機関向けから個人クリエイター向けへと対象を拡大しました。サブスクリプション方式で、写真の真正性をWeb上で検証・公開できるソリューションを提供します。",
+    "insight": "AIによる生成画像や加工画像が増える中、撮影データの真正性保証は今後カメラの標準機能として重要性を増すでしょう。エンジニアリングの観点では、信頼性を担保する署名技術と、検証結果をWeb上でどのように安全に提示するかというエコシステムの構築が鍵となります。",
+    "sourceUrl": "https://www.dpreview.com/news/2026/12/02/sony-expands-camera-verify-beyond-newsrooms-with-a-subscription/",
+    "sourceName": "DPReview",
+    "originalImageUrl": "https://petapixel.com/assets/uploads/2026/12/OBSBOT-CEO-Interview-Cover.jpg",
+    "originalImageArticleUrl": "https://petapixel.com/2026/12/02/obsbots-ceo-on-building-cameras-that-operate-themselves/",
+    "displayDate": "2026-12-03"
+  }
+}
