@@ -1,0 +1,102 @@
+{
+  "SRD / XR": {
+    "title": "SnapのARグラス「Specs」登場、課題はバッテリー寿命",
+    "summary": "Snapが提供を開始した2,195ドルのARグラス「Specs」が話題です。アンビエントコンピューティングの可能性を示す一方で、バッテリーの持続時間が短く、長時間利用という実用面で大きな課題が浮き彫りになりました。",
+    "insight": "ウェアラブルデバイスのUXにおいて、処理能力とバッテリー駆動時間のトレードオフは依然として最大の障壁です。エンジニアとしては、エッジでの計算最適化だけでなく、いかに電力消費を抑えつつ自然なUIを実現するかの設計思想が、AR普及の鍵になると考えられます。",
+    "sourceUrl": "https://finance.biggo.jp/news/d44f923e-896f-43c1-a3a2-aabbbb471d2c",
+    "sourceName": "BigGo ファイナンス",
+    "originalImageUrl": "https://img.biggo.com/wV5ZE-35WX_ndlfCiKp0nAF9InSrjQ5sfhAUuumz0lY/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2Q0NGY5MjNlLTg5NmYtNDNjMS1hM2EyLWFhYmJiYjQ3MWQyY18xNzk2MzA4MTI1X2RlZmF1bHQuanBn.jpg",
+    "originalImageArticleUrl": "https://finance.biggo.jp/news/d44f923e-896f-43c1-a3a2-aabbbb471d2c",
+    "displayDate": "2026-12-04"
+  },
+  "AI": {
+    "title": "AIの脅威か、NSAが暗号化へのリスクを警告",
+    "summary": "AI技術の急速な進化が既存の暗号化方式に対する脅威となる可能性があるとして、NSAや大手テック企業が警鐘を鳴らしました。AIを活用したサイバー攻撃が激化する中、耐量子計算機暗号（PQC）への移行など、セキュリティの再設計が急務となっています。",
+    "insight": "AIを用いた攻撃者の計算能力向上が、従来の暗号資産や通信の機密性を無効化する懸念が高まっています。エンジニアは現在のアセットを保護するだけでなく、耐量子暗号（Post-Quantum Cryptography）の準備や、暗号化パイプラインの現代化を将来のロードマップに組み込む必要があります。",
+    "sourceUrl": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+    "sourceName": "Reuters",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+    "displayDate": "2026-12-04"
+  },
+  "TV": {
+    "title": "サイバーマンデーでOLEDテレビが大幅割引中",
+    "summary": "サイバーマンデーのセールにより、LGのOLEDテレビをはじめとした高性能ディスプレイが大幅な割引価格で提供されています。65インチモデルが849.99ドルから購入できるなど、家電の買い替えを検討している層には注目の状況です。",
+    "insight": "OLED（有機EL）パネルの価格下落は、高リフレッシュレート対応のゲーミング環境を構築したいエンジニアにとって、PCモニター代わりとしての導入ハードルを下げる良い機会です。特にLGのCシリーズのような低遅延・高画質なモデルは、開発環境のアップグレードやマルチメディア体験の向上に最適です。",
+    "sourceUrl": "https://mashable.com/tech/cyber-monday-best-tv-live-deals-2026",
+    "sourceName": "Mashable",
+    "originalImageUrl": "https://helios-i.mashable.com/imagery/articles/04Ry2gj9I16icsCAlMDobkv/hero-image.fill.size_1200x675.v1796023294.png",
+    "originalImageArticleUrl": "https://mashable.com/tech/cyber-monday-best-tv-live-deals-2026",
+    "displayDate": "2026-12-04"
+  },
+  "SONY": {
+    "title": "ソニーの「Camera Verify」が個人利用可能に：偽造対策の技術動向",
+    "summary": "ソニーは、写真の真正性を証明する機能「Camera Verify」を個人ユーザーにも開放しました。撮影時に生成された署名を付与し、AI生成や改ざんが行われていないかを検証することで、画像の信頼性を担保する仕組みです。",
+    "insight": "C2PA規格に準拠した画像認証技術は、生成AIの普及によるディープフェイク対策として重要度が増しています。エンジニアとしては、ハードウェアベースのデジタル署名がどのように信頼の起点（Root of Trust）となるのか、システムセキュリティの観点から注目すべきトピックです。",
+    "sourceUrl": "https://news.mynavi.jp/article/20261203-5473905/",
+    "sourceName": "マイナビニュース",
+    "originalImageUrl": "https://news.mynavi.jp/article/20261203-5473905/ogp_images/ogp.jpg",
+    "originalImageArticleUrl": "https://news.mynavi.jp/article/20261203-5473905/",
+    "displayDate": "2026-12-04"
+  },
+  "TCL": {
+    "title": "TCL傘下CSOTがUDCとOLED材料供給で提携強化",
+    "summary": "TCLのディスプレイパネル子会社であるTCL China Star（CSOT）が、有機EL（OLED）技術大手のUniversal Display Corporation（UDC）と、長期的な材料供給およびライセンス契約を締結したと発表しました。この提携により、次世代OLEDディスプレイの開発と量産体制がさらに強化される見込みです。",
+    "insight": "ディスプレイ業界のサプライチェーンにおいて、OLED材料の囲い込みは競争力の源泉です。特にUDCのようなキープレイヤーとの長期契約は、TCLがハイエンドパネル市場における技術優位性を維持するための戦略的投資といえます。",
+    "sourceUrl": "https://www.oled-info.com/universal-display-and-tcl-csot-sign-new-long-term-oled-material-supply-and",
+    "sourceName": "OLED-Info",
+    "originalImageUrl": "https://www.oled-info.com/sites/default/files/mcp-uploads/UDC-TCL-CSOT-new-long-term-OLED-agreements.png",
+    "originalImageArticleUrl": "https://www.oled-info.com/universal-display-and-tcl-csot-sign-new-long-term-oled-material-supply-and",
+    "displayDate": "2026-12-04"
+  },
+  "Projector": {
+    "title": "XGIMIがプロジェクター技術を応用したレーザー刻印機を発表",
+    "summary": "プロジェクター大手のXGIMIが、投影技術を活用して加工対象物にデザインをプレビューできるレーザー刻印機「MakeZen Lumina」を発表しました。従来のレーザー加工機にあった「位置合わせの難しさ」を、プロジェクターによる事前投影で解決する直感的なUXが特徴です。",
+    "insight": "プロジェクションマッピング技術をUIとして活用し、フィジカルな製造現場のUXを劇的に改善する興味深いアプローチです。既存の光学デバイスの応用範囲を広げるハードウェア開発の視点として参考になります。",
+    "sourceUrl": "https://www.theverge.com/tech/1048833/xgimi-makezen-laser-engraver-projector-diy",
+    "sourceName": "The Verge",
+    "originalImageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/makezen1.jpg?quality=90&strip=all&crop=0%2C10.740836125969%2C100%2C78.518327748063&w=1200",
+    "originalImageArticleUrl": "https://www.theverge.com/tech/1048833/xgimi-makezen-laser-engraver-projector-diy",
+    "displayDate": "2026-12-04"
+  },
+  "LED Wall Display": {
+    "title": "LEDディスプレイの技術者へ捧ぐ「やりながら学ぶ」という哲学",
+    "summary": "デジタルサイネージ業界で活躍するエンジニアのキャリアを特集した記事。LEDの設計から製造、現場設置までを経験したベテランが、理論だけでなく手を動かして「壊しては改善する」ことで習得する「やりながら学ぶ（Yarinagara manabu）」姿勢の重要性を説いています。",
+    "insight": "技術の進化が早いLED分野において、スペックシートを追うだけでなく、物理的な製造プロセスや光学特性まで深く関与することが、独自の製品開発（カスタム設計）には不可欠です。インフラとしての信頼性とイノベーションを両立させるには、現場での失敗と試行錯誤から得られる泥臭い知見こそが最大の資産となります。",
+    "sourceUrl": "https://www.digitalsignagetoday.com/articles/day-in-the-life-led-designerengineer/",
+    "sourceName": "Digital Signage Today | Latest Media",
+    "originalImageUrl": "https://nmgprod.s3.amazonaws.com/media/file/9f/1e/ab1957c3770fb0beee505948875c/cover_image__g1nkRscT__Rob_Bint_16x9_1920x1080.jpg.360x190_q85_crop_upscale.webp",
+    "originalImageArticleUrl": "https://www.digitalsignagetoday.com/articles/day-in-the-life-led-designerengineer/",
+    "displayDate": "2026-12-04"
+  },
+  "Gaming Monitor": {
+    "title": "驚異の750Hz！次世代ゲーミングモニターの登場",
+    "summary": "ASUSから、最大750Hzのリフレッシュレートに対応したトリプルモードの有機EL（OLED）ゲーミングモニターが発表される見込みです。高解像度と超高速描画の両立が期待される最新のディスプレイ技術です。",
+    "insight": "リフレッシュレートの極限追及は、レンダリングパイプラインや入力遅延の制約をどこまで削れるかという技術的挑戦です。開発者は、高フレームレート環境におけるアプリケーションの描画負荷やV-Syncの挙動について再考する良い機会となるでしょう。",
+    "sourceUrl": "https://www.notebookcheck.net/Asus-triple-mode-OLED-gaming-monitor-with-up-to-750-Hz-refresh-rate-leaks-ahead-of-official-announcement.1467208.0.html",
+    "sourceName": "Notebookcheck",
+    "originalImageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/asus-rog-triple-mode-oled.jpg",
+    "originalImageArticleUrl": "https://www.notebookcheck.net/Asus-triple-mode-OLED-gaming-monitor-with-up-to-750-Hz-refresh-rate-leaks-ahead-of-official-announcement.1467208.0.html",
+    "displayDate": "2026-12-04"
+  },
+  "Production Monitor": {
+    "title": "Nikon Z70発表：APS-Cで8K/60p録画を実現",
+    "summary": "NikonからAPS-Cミラーレスの新機種「Z70」が発表されました。41MPの裏面照射型センサーとEXPEED 7を搭載し、APS-C機として世界初となる内部での8K/60p 12bit RAW撮影を実現。さらに7.5段分の強力な手ぶれ補正や秒間120コマの連写性能など、フラッグシップ級のスペックを小型ボディに詰め込んだ注目のモデルです。",
+    "insight": "41MPもの高画素センサーで8K/60p内部収録を可能にした点は、データ処理パイプラインの進化を感じさせます。ハードウェアの高速化により、APS-Cフォーマットでもプロフェッショナルな映像制作フローをどこまでコンパクトに完結できるか、エンジニアリング視点でも非常に興味深いアップデートです。",
+    "sourceUrl": "https://www.cined.com/nikon-z70-announced-41mp-aps-c-sensor-internal-8k-60p-12-bit-raw-and-7-5-stop-ibis/",
+    "sourceName": "CineD",
+    "originalImageUrl": "https://www.cined.com/content/uploads/2026/12/nikon-z70-sensor-300x169.jpg",
+    "originalImageArticleUrl": "https://www.cined.com/nikon-z70-announced-41mp-aps-c-sensor-internal-8k-60p-12-bit-raw-and-7-5-stop-ibis/",
+    "displayDate": "2026-12-04"
+  },
+  "Camera Control": {
+    "title": "SSDの寿命を削る？PCソフトの背景書き込み問題",
+    "summary": "NVIDIAやAMD、Adobeなどの主要ソフトが、ユーザーが意図しない背景での大量のデータ書き込みを行っていると報告されています。これがSSDの物理的な寿命を過度に削っている可能性があり、開発者として注目すべき問題です。",
+    "insight": "バックグラウンドプロセスによるI/O負荷は、長期間運用される開発環境のSSD寿命に直結します。エンジニアとしてOSやアプリのディスクアクセス監視を見直し、不要な書き込みを抑制する設計や設定を検討する良い機会です。",
+    "sourceUrl": "https://petapixel.com/2026/12/03/bad-news-for-ssds-as-major-software-reportedly-runs-wild/",
+    "sourceName": "PetaPixel",
+    "originalImageUrl": "https://petapixel.com/assets/uploads/2026/12/binary-code-bg-featured.jpg",
+    "originalImageArticleUrl": "https://petapixel.com/2026/12/03/bad-news-for-ssds-as-major-software-reportedly-runs-wild/",
+    "displayDate": "2026-12-04"
+  }
+}
