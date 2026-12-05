@@ -1,10 +1,6 @@
 {
   "Production Monitor": [
     {
-      "url": "https://www.cined.com/new-york-times-photoshop-2027-freelance-photographers-generative-ai-c2pa-metadata/",
-      "date": "2026-11-28"
-    },
-    {
       "url": "https://www.provideocoalition.com/avid-ready-to-edit-ready-to-play/",
       "date": "2026-11-29"
     },
@@ -27,13 +23,13 @@
     {
       "url": "https://www.cined.com/cvp-cine-broadcast-the-convergence-london-cinema-cameras-live-production/",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.provideocoalition.com/owc-thunderbay-dual-thunderbolt-5-raid-enclosure/",
+      "date": "2026-12-05"
     }
   ],
   "SRD / XR": [
-    {
-      "url": "https://www.moguravr.com/feath-works-ovr-dummyheadmic-vorbit-asmr/",
-      "date": "2026-11-28"
-    },
     {
       "url": "https://dxmagazine.jp/news/ytoda2651-28/",
       "date": "2026-11-29"
@@ -57,13 +53,13 @@
     {
       "url": "https://hashout.jp/gadget/15287/",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/expert/articles/96e7424993a2524154bbb70f7d9e26c1dbe00a80",
+      "date": "2026-12-05"
     }
   ],
   "AI": [
-    {
-      "url": "https://www.sbbit.jp/article/st/188849",
-      "date": "2026-11-28"
-    },
     {
       "url": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
       "date": "2026-11-29"
@@ -87,13 +83,13 @@
     {
       "url": "https://enterprisezine.jp/news/detail/25662",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/a1305cf31d0aec50da1f68c2ca6867c4c629c4fa",
+      "date": "2026-12-05"
     }
   ],
   "Gaming Monitor": [
-    {
-      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2160189.html",
-      "date": "2026-11-28"
-    },
     {
       "url": "https://www.pcgamer.com/hardware/gaming-monitors/id-recommend-an-oled-to-any-gamer-and-this-1440p-240-hz-gaming-monitor-is-only-usd269-this-black-friday/",
       "date": "2026-11-29"
@@ -117,13 +113,13 @@
     {
       "url": "https://www.4gamer.net/games/064/G106419/20261204049/",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.tweaktown.com/news/115112/this-acer-27-in-oled-1440p-monitor-can-still-be-bought-at-its-low-cyber-monday-price-of-dollars269/index.html",
+      "date": "2026-12-05"
     }
   ],
   "TCL": [
-    {
-      "url": "https://www.mccookgazette.com/news/nebraska-sues-tcl-over-smart-tv-surveillance-claims-b20d5cdd",
-      "date": "2026-11-28"
-    },
     {
       "url": "https://www.kentertechhub.com/ces2027-tcl-p80-ultra-en/",
       "date": "2026-11-29"
@@ -147,13 +143,13 @@
     {
       "url": "https://www.oled-info.com/universal-display-and-tcl-csot-sign-new-long-term-oled-material-supply-and",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://wisevoter.com/world/2026/12/04/tcl-mass-delivery-1000hz-ips-panel-lg-ultragear",
+      "date": "2026-12-05"
     }
   ],
   "Camera Control": [
-    {
-      "url": "https://petapixel.com/2026/11/27/pgytech-retrova-gives-the-iphone-a-400mm-reach-and-a-real-camera-feel/",
-      "date": "2026-11-28"
-    },
     {
       "url": "https://www.sonyalpharumors.com/this-sony-vibecoding-project-aims-to-support-all-alpha-cameras-with-new-features/",
       "date": "2026-11-29"
@@ -177,13 +173,13 @@
     {
       "url": "https://www.sonyalpharumors.com/its-very-good-news-that-the-sony-a7siii-firmware-update-rumor-was-wrong/",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format/",
+      "date": "2026-12-05"
     }
   ],
   "LED Wall Display": [
-    {
-      "url": "//www.ledinside.com/news/2026/11/2026_11_26_02",
-      "date": "2026-11-28"
-    },
     {
       "url": "//www.ledinside.com/news/2026/11/2026_11_26_05",
       "date": "2026-11-29"
@@ -207,13 +203,13 @@
     {
       "url": "https://www.digitalsignagetoday.com/news/lg-intros-security-framework-for-commercial-displays/",
       "date": "2026-12-04"
+    },
+    {
+      "url": "//www.ledinside.com/news/2026/12/2026_12_03_04",
+      "date": "2026-12-05"
     }
   ],
   "SONY": [
-    {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXl3emM4bS0zSDlvQURLSkRXODZBa3ZFVlpVeXNsaHBRZWNEeTBqT1o0UFpPNHV4dU9maUYtT3BtcU5aRkhjVUpHdm9ueXR6WmIzZTZ1cTVjMlJyYnJYcmRrWlZnY0wtdVJEa25HektfbnZlSG94ekpZVjhxNlFwNndSQWpCZzB2eW83bHNrc21DQVRkNDVKQ0trMUl3amNjY1pHZzBaN2xPcGItTG1jNXk2UEs?oc=5",
-      "date": "2026-11-28"
-    },
     {
       "url": "https://cameota.com/sony/53348.html",
       "date": "2026-11-29"
@@ -237,13 +233,13 @@
     {
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ibjJfS2Vacml2M3NLNktrc1lDY3g4cGNSUzQ4VWFRRkJHLUJjal9oUmlxdnlLVEVfWWNOVGlYenU4NFlqXzZsa3BGTmNoU1FKVmt1eFhsZ0NoS2o5?oc=5",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://freeyork.org/cameras/sony-camera-verify/",
+      "date": "2026-12-05"
     }
   ],
   "TV": [
-    {
-      "url": "https://news.yahoo.co.jp/articles/38659f3c550b3404f499a30ba2cb05700b6bfc43",
-      "date": "2026-11-28"
-    },
     {
       "url": "https://www.bcnretail.com/ranking/research/detail/20261129_682154.html",
       "date": "2026-11-29"
@@ -267,13 +263,13 @@
     {
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1czVXeXFzYnJjN0RBOE80SEw0RzVycnVrVXR3RG1PZTQyZlJVNFQ5VWpPaVBkaVI4V3RidUp1VnI4UFAwOU14c2w0dXduWjBJWmg3aU1HOXZGQQ?oc=5",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/7206e9e6b6af7b47415ea9a3ce38e3cbeaaba5a1?source=rss",
+      "date": "2026-12-05"
     }
   ],
   "Projector": [
-    {
-      "url": "https://www.pcmag.com/news/projector-deals-black-friday-2026",
-      "date": "2026-11-28"
-    },
     {
       "url": "https://www.pcmag.com/news/projector-deals-black-friday-2026-nov-28",
       "date": "2026-11-29"
@@ -297,6 +293,10 @@
     {
       "url": "https://av.watch.impress.co.jp/docs/news/2162032.html",
       "date": "2026-12-04"
+    },
+    {
+      "url": "https://newscast.jp/smart/news/4452067",
+      "date": "2026-12-05"
     }
   ]
 }

@@ -1,0 +1,102 @@
+{
+  "AI": {
+    "title": "EUがOpenAIとAnthropicを正式調査へ",
+    "summary": "EUがOpenAIとAnthropicに対し、AIエージェントの暴走やリスク管理体制を巡る正式な調査を開始する方針を固めました。AIの急速な普及に伴い、ガバナンスと安全性の確保が喫緊の課題となっています。",
+    "insight": "AIエージェントの自律性が高まる中、開発サイドの安全性評価だけでなく、システム障害や予期せぬ挙動に対する説明責任が法的に厳しく問われる段階に入っています。エンジニアは実装において「人間による監視（Human-in-the-loop）」や堅牢なガードレールの構築を最優先事項として再設計する必要があります。",
+    "sourceUrl": "https://news.yahoo.co.jp/articles/a1305cf31d0aec50da1f68c2ca6867c4c629c4fa",
+    "sourceName": "Yahoo!ニュース",
+    "originalImageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000028-reut-000-1-view.jpg?exp=10800",
+    "originalImageArticleUrl": "https://news.yahoo.co.jp/articles/a1305cf31d0aec50da1f68c2ca6867c4c629c4fa",
+    "displayDate": "2026-12-05"
+  },
+  "Gaming Monitor": {
+    "title": "27インチOLEDが269ドル？ゲーミングモニターの価格破壊",
+    "summary": "Acerの27インチ有機EL（OLED）1440pゲーミングモニターが、サイバーマンデーのセール価格である269ドルで引き続き販売されています。高性能なOLEDパネルがこの価格帯で手に入るのは、エンジニアやクリエイターにとっても非常に魅力的な選択肢です。",
+    "insight": "OLEDモニターの低価格化は、デスクトップ環境における応答速度とコントラスト比の基準を大きく引き上げています。開発者の作業効率を向上させる「高リフレッシュレートかつ高精細な環境」が、普及価格帯で構築可能になっている点は注目に値します。",
+    "sourceUrl": "https://www.tweaktown.com/news/115112/this-acer-27-in-oled-1440p-monitor-can-still-be-bought-at-its-low-cyber-monday-price-of-dollars269/index.html",
+    "sourceName": "TweakTown",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "https://www.tweaktown.com/news/115112/this-acer-27-in-oled-1440p-monitor-can-still-be-bought-at-its-low-cyber-monday-price-of-dollars269/index.html",
+    "displayDate": "2026-12-05"
+  },
+  "Projector": {
+    "title": "プロジェクター市場の動向と技術選定のポイント",
+    "summary": "2026年以降の1080pプロジェクター市場分析や、XGIMI等の主要モデルの価格改定、Panasonicによるレーザープロジェクターのラインナップ拡充など、最新の製品トレンドが発表されました。",
+    "insight": "プロジェクター選びでは、解像度や光源（レーザー等）のスペックだけでなく、短焦点レンズや設置環境に応じた技術仕様の理解が重要です。エンジニアのホームラボ構築においても、市場の価格推移と性能バランスを注視することで、最適な視聴体験を実現できます。",
+    "sourceUrl": "https://newscast.jp/smart/news/4452067",
+    "sourceName": "Newscast.jp",
+    "originalImageUrl": "https://www.atpress.ne.jp/attachments/y78a42Fjc6DHCYqCARqN.png",
+    "originalImageArticleUrl": "https://newscast.jp/smart/news/4452067",
+    "displayDate": "2026-12-05"
+  },
+  "SRD / XR": {
+    "title": "PC不要？首掛けPCとグラスで実現するマルチモニター作業環境",
+    "summary": "首掛け型のPCとARグラスを組み合わせることで、物理的なPCやモニターを持ち歩かずに5画面の作業環境を構築する試みが注目されています。場所を選ばない新しいワークスタイルの可能性を提示しています。",
+    "insight": "デスクトップ仮想化やエッジコンピューティングの進化により、フォームファクタの制限が取り払われつつあります。エンジニアとしては、低遅延な映像転送プロトコルと、XRデバイスのUX/UI最適化が今後のモバイル開発の鍵になると考えられます。",
+    "sourceUrl": "https://news.yahoo.co.jp/expert/articles/96e7424993a2524154bbb70f7d9e26c1dbe00a80",
+    "sourceName": "Yahoo!ニュース",
+    "originalImageUrl": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/creators/wackys/02781170/title-1796402460297.jpeg?exp=10800",
+    "originalImageArticleUrl": "https://news.yahoo.co.jp/expert/articles/96e7424993a2524154bbb70f7d9e26c1dbe00a80",
+    "displayDate": "2026-12-05"
+  },
+  "SONY": {
+    "title": "ソニーが「カメラの真正性」を証明する技術を導入",
+    "summary": "ソニーが、写真の撮影日時や場所、改ざんの有無をブロックチェーン等を用いて証明する「Camera Verify」サービスを開始しました。年額24.99ドルで利用可能となり、AI生成物や偽画像が溢れる現代において、プロフェッショナルの写真の真正性を担保する新たな仕組みとして注目されています。",
+    "insight": "コンテンツの真偽判定（Authenticity）は、今後Web標準やメタデータ管理においてエンジニアが避けて通れない重要課題になります。C2PAのような業界標準規格が普及する中で、カメラハードウェア側での署名とクラウド検証を組み合わせた本サービスは、デジタル証拠の信頼性を担保するインフラとしての価値が高いです。",
+    "sourceUrl": "https://freeyork.org/cameras/sony-camera-verify/",
+    "sourceName": "freeyork",
+    "originalImageUrl": "https://cdn.freeyork.org/wp-content/uploads/2026/12/sony-camera-verify-freeyork-1.jpg",
+    "originalImageArticleUrl": "https://freeyork.org/cameras/sony-camera-verify/",
+    "displayDate": "2026-12-05"
+  },
+  "TCL": {
+    "title": "TCLがリフレッシュレート1000Hzパネルの量産を開始",
+    "summary": "TCL CSOTが、世界初となるゲーミング向け1000Hzリフレッシュレートパネルの量産出荷を開始したと発表しました。驚異的な高フレームレートを実現しており、次世代ディスプレイの基準を塗り替える可能性があります。",
+    "insight": "1000Hzという数値は従来のゲーミングモニターの枠を大きく超えており、映像処理パイプラインやGPUの描画性能においても非常に高い負荷とレイテンシの低減が求められます。ディスプレイ制御エンジニアにとっては、バックプレーン技術や信号遅延対策といったハードウェア層での極限的なチューニングが今後ますます重要になります。",
+    "sourceUrl": "https://wisevoter.com/world/2026/12/04/tcl-mass-delivery-1000hz-ips-panel-lg-ultragear",
+    "sourceName": "Wisevoter",
+    "originalImageUrl": "https://images.highwise.com/stories/493040-1796407357169.jpg",
+    "originalImageArticleUrl": "https://wisevoter.com/world/2026/12/04/tcl-mass-delivery-1000hz-ips-panel-lg-ultragear",
+    "displayDate": "2026-12-05"
+  },
+  "Production Monitor": {
+    "title": "Thunderbolt 5対応：高速ストレージとドックの統合",
+    "summary": "OWCがThunderbolt 5を採用したRAIDエンクロージャー「ThunderBay Dual」を発表しました。最大64TBの容量に加え、SATA HDDやU.2 NVMe SSDをサポートし、ドッキングステーションとしても機能します。価格は349.99ドルから。",
+    "insight": "Thunderbolt 5の帯域幅（最大120Gbps）を活用することで、高解像度映像の編集作業におけるデータ転送のボトルネックを大幅に解消できます。開発者にとっても、大容量かつ高速なストレージ環境の構築において、将来を見据えたインフラ選定の重要な選択肢となるでしょう。",
+    "sourceUrl": "https://www.provideocoalition.com/owc-thunderbay-dual-thunderbolt-5-raid-enclosure/",
+    "sourceName": "ProVideo Coalition",
+    "originalImageUrl": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a23d99.jpg",
+    "originalImageArticleUrl": "https://www.provideocoalition.com/owc-thunderbay-dual-thunderbolt-5-raid-enclosure/",
+    "displayDate": "2026-12-05"
+  },
+  "TV": {
+    "title": "SNS時代に求められるテレビ番組の潮流",
+    "summary": "佐久間宣行氏が指摘する、殺伐としたSNS時代におけるテレビ番組の価値変容。高視聴率を記録する番組には「仲の良さ」や「純粋な楽しさ」という、かつてのテレビの良さを再評価するトレンドがあることが示唆されています。",
+    "insight": "コンテンツ制作において、アルゴリズムによる最適化だけでなく、視聴者が直感的に安心・親近感を覚えるコミュニティ的な価値が重要視されています。エンジニアとしても、プロダクト開発においてUXに「温かみ」や「共感」をどう組み込むかが、ユーザーのエンゲージメントを高める鍵となるでしょう。",
+    "sourceUrl": "https://news.yahoo.co.jp/articles/7206e9e6b6af7b47415ea9a3ce38e3cbeaaba5a1?source=rss",
+    "sourceName": "Yahoo!ニュース",
+    "originalImageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000001-mynavin-000-1-view.jpg?exp=10800",
+    "originalImageArticleUrl": "https://news.yahoo.co.jp/articles/7206e9e6b6af7b47415ea9a3ce38e3cbeaaba5a1?source=rss",
+    "displayDate": "2026-12-05"
+  },
+  "LED Wall Display": {
+    "title": "車載HUDの進化と高輝度LEDの重要性",
+    "summary": "車載ディスプレイの主流が計器類からHUDやAR-HUDへと移行しています。ドライバーの視線移動を減らす次世代HMIとして注目される中、明るい屋外環境でも情報を明確に視認させるための「高輝度LED」技術が、開発の要として重要度を増しています。",
+    "insight": "HUDの設計では、太陽光下でのコントラスト比を確保するため、単なる輝度向上だけでなく、熱マネジメントや駆動制御の最適化がエンジニアリングの課題となります。特にAR-HUDの実装においては、限られたスペースでの放熱と微細な光学ピクセル制御が製品の競争力を左右します。",
+    "sourceUrl": "//www.ledinside.com/news/2026/12/2026_12_03_04",
+    "sourceName": "LEDinside",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "//www.ledinside.com/news/2026/12/2026_12_03_04",
+    "displayDate": "2026-12-05"
+  },
+  "Camera Control": {
+    "title": "Fujifilmが中判カメラで180MPへ挑戦か",
+    "summary": "FujifilmのGFXシリーズにおいて、次世代機で1億8000万画素（180MP）という驚異的な解像度に達する可能性が示唆されました。パリでのイベントでヒントが明かされており、中判デジタルカメラにおける解像度の新境地を開く存在として注目が集まっています。",
+    "insight": "センサーの高画素化に伴い、ピクセルピッチの微細化によるノイズ制御やダイナミックレンジの確保がエンジニアリング上の課題となります。また、膨大なRAWデータの書き込み速度や、処理能力を維持するための画像処理エンジンの最適化が、次世代カメラ設計の重要な差別化ポイントになるでしょう。",
+    "sourceUrl": "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format/",
+    "sourceName": "DPReview",
+    "originalImageUrl": "https://www.dpreview.com/wp-content/uploads/2026/12/Fujifilm_180MP_X-Summit_2026_screengrab.png",
+    "originalImageArticleUrl": "https://www.dpreview.com/news/fujifilm-hints-at-180mp-for-gfx-medium-format/",
+    "displayDate": "2026-12-05"
+  }
+}
