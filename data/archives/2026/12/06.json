@@ -1,0 +1,102 @@
+{
+  "AI": {
+    "title": "AIがもたらすセキュリティ脅威：暗号化とインフラへの懸念",
+    "summary": "AIが次世代のサイバー攻撃手段として台頭しています。FBIは自律型AIを用いた重要インフラへの攻撃を警告し、Politico誌は将来的な暗号化技術への脅威を指摘しました。AIの活用が攻撃者側で急速に進んでおり、守る側には新たな防御戦略の策定が急務となっています。",
+    "insight": "AIを利用した自動攻撃や脆弱性探索が現実化する中で、従来の静的なセキュリティモデルだけでは不十分です。エンジニアとしては、AIが生成するコードや攻撃パターンを想定した防御技術の導入と、暗号アルゴリズムの耐量子・耐AI的な見直しを検討し始める時期に来ています。",
+    "sourceUrl": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "sourceName": "The Hacker News",
+    "originalImageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1700-nu-rw-lo-l85-e365/fbi-ai.png",
+    "originalImageArticleUrl": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "displayDate": "2026-12-06"
+  },
+  "SONY": {
+    "title": "2026年カメラメーカー格付けでソニーが首位を獲得",
+    "summary": "有名なカメラレビュアーであるChris、Jordan、Gordonの3氏による2026年のカメラメーカー格付けにおいて、ソニーが最高評価のトップを獲得しました。製品ラインナップの充実や技術革新が高く評価されています。",
+    "insight": "ソニーはセンサー技術やAF性能だけでなく、クリエイター向けのワークフロー支援や認証技術（Camera Verify）など、ハードウェアとソフトの統合エコシステム構築で他社をリードしています。エンジニア視点では、単なるハードウェア性能の追求から、画像改ざん検知やデータ信頼性という社会的な課題解決へ領域を広げている点が注目です。",
+    "sourceUrl": "https://www.sonyalpharumors.com/chris-jordan-and-gordon-grade-every-camera-maker-in-2026-sony-takes-the-top-spot/",
+    "sourceName": "SonyAlphaRumors",
+    "originalImageUrl": "https://www.sonyalpharumors.com/wp-content/uploads/2026/02/300%D1%85600.jpg",
+    "originalImageArticleUrl": "https://www.sonyalpharumors.com/chris-jordan-and-gordon-grade-every-camera-maker-in-2026-sony-takes-the-top-spot/",
+    "displayDate": "2026-12-06"
+  },
+  "TCL": {
+    "title": "TCLのThunderbird 32U8B、ハイリフレッシュレート対応モニターとして登場",
+    "summary": "TCLは新モニター「Thunderbird 32U8B」を発表しました。QD-Mini LED技術を採用し、4K/160HzとフルHD/320Hzのデュアルモード切り替えが可能な点が特徴で、クリエイティブ作業から競技性の高いゲームまで幅広い用途をカバーする高機能モデルです。",
+    "insight": "Mini LEDと量子ドットを組み合わせた高コントラストなディスプレイが、ゲーミングモニター市場で手頃な価格帯に普及しつつあります。リフレッシュレートの可変モード切り替えは、単一のハードウェアで解像度優先とフレームレート優先を使い分けるエンジニアにとって興味深いUI/UXの進化です。",
+    "sourceUrl": "https://www.gizmochina.com/2026/12/05/thunderbird-32u8b-qd-mini-led-monitor-launched-specs-price/",
+    "sourceName": "Gizmochina",
+    "originalImageUrl": "https://www.gizmochina.com/wp-content/uploads/2026/12/thunderbird-32u8b-qd-mini-led-monitor.png",
+    "originalImageArticleUrl": "https://www.gizmochina.com/2026/12/05/thunderbird-32u8b-qd-mini-led-monitor-launched-specs-price/",
+    "displayDate": "2026-12-06"
+  },
+  "SRD / XR": {
+    "title": "積木製作、安全体感VRの教育向けプラン開始",
+    "summary": "積木製作が、建設現場等の事故を疑似体験できる「安全体感VRトレーニング」のアカデミックプランの提供を開始。50分授業モデルなど教育現場への導入が容易な構成となっており、XR技術が産業安全教育の標準ツールとして普及しつつあることを示しています。",
+    "insight": "VRによる没入型体験は座学よりも圧倒的に記憶の定着率が高く、安全教育に最適です。エンジニアの視点では、こうした教育現場への展開において、セットアップの簡便さやハードウェアの管理コストを抑えるUX設計が普及の鍵を握っています。",
+    "sourceUrl": "https://www.kknews.co.jp/news/20261206o03",
+    "sourceName": "教育家庭新聞社",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "https://www.kknews.co.jp/news/20261206o03",
+    "displayDate": "2026-12-06"
+  },
+  "TV": {
+    "title": "在京テレビ5社のスポット収入が減少、業界の構造変化が鮮明に",
+    "summary": "在京テレビ5社の上期スポット収入が前年同期比7.1％減となりました。フジテレビがシェアを回復させた一方、その他4社は13.9〜28.9％の大幅な減収となっており、テレビ広告市場の冷え込みと収益構造の激しい変化が浮き彫りになっています。",
+    "insight": "広告収入がデジタルへシフトする中、テレビ業界の収益モデルは大きな転換期を迎えています。エンジニアの視点では、視聴データと広告配信の最適化を担うアドテク技術や、TVerに代表されるコネクテッドTV（CTV）向け配信プラットフォームの重要性が今後さらに高まるでしょう。",
+    "sourceUrl": "https://kyodonewsprwire.jp/corp/shioj/12949/",
+    "sourceName": "共同通信PRワイヤー",
+    "originalImageUrl": "https://kyodonewsprwire.jp/corp/wp-kyodonewsprwire/wp-content/uploads/2026/12/tvad20261206-cover.jpg",
+    "originalImageArticleUrl": "https://kyodonewsprwire.jp/corp/shioj/12949/",
+    "displayDate": "2026-12-06"
+  },
+  "Gaming Monitor": {
+    "title": "360Hz QD-OLEDが379ドルに！価格破壊が進行中",
+    "summary": "Alienwareの高性能ゲーミングモニター（360Hz QD-OLED）が379ドルという過去最安値圏まで下落しました。ブラックフライデー以降、ハイエンドな有機ELディスプレイが急速に普及価格帯へ突入しており、ゲーミング環境のハードウェア要件が大きく変化しています。",
+    "insight": "高リフレッシュレートのOLEDがコモディティ化し始めており、開発現場におけるテスト環境やリファレンス環境の刷新タイミングとして注視すべきです。特に低レイテンシ環境が一般的になることで、UI/UXの描画パフォーマンスに対するユーザー側の許容度も厳しくなると予測されます。",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBWcjNXNmhzZnluLVNzclZBa0VqWnhqeTBIZ1Zsb3RXSU9XaVpLc3h3ZXVqY0hZTnFIUGxzT3lPZ3lVRFFR?oc=5",
+    "sourceName": "Digg",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBWcjNXNmhzZnluLVNzclZBa0VqWnhqeTBIZ1Zsb3RXSU9XaVpLc3h3ZXVqY0hZTnFIUGxzT3lPZ3lVRFFR?oc=5",
+    "displayDate": "2026-12-06"
+  },
+  "LED Wall Display": {
+    "title": "AvicenaとEnnostar、MicroLED光インターコネクトで戦略的提携",
+    "summary": "AvicenaとEnnostarが、MicroLED技術を活用した次世代の光インターコネクト製品「LightBundle」の開発・製造で提携を発表しました。Ennostarの高度なLED製造プロセスをAvicenaの高速光通信技術に組み込み、データセンター等の高密度通信市場へ展開します。",
+    "insight": "MicroLEDはディスプレイ用途だけでなく、低消費電力かつ高帯域なチップ間通信（Optical Interconnect）の物理層としても注目されています。高密度なピクセル制御技術が通信インフラの省電力化を支える好例です。",
+    "sourceUrl": "//www.ledinside.com/news/2026/12/2026_12_03_01",
+    "sourceName": "LEDinside",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "//www.ledinside.com/news/2026/12/2026_12_03_01",
+    "displayDate": "2026-12-06"
+  },
+  "Projector": {
+    "title": "1,000ドル以下で4K×トリプルレーザー！XGIMI Elfin Flipの衝撃",
+    "summary": "XGIMIから発表された「Elfin Flip 4K」は、1,000ドルを切る価格ながらトリプルレーザー光源を搭載し、高画質な映像体験をコンパクトな筐体で実現。最新プロジェクターの価格破壊と小型化の進化が注目を集めています。",
+    "insight": "トリプルレーザーのようなハイエンド技術が普及価格帯に降りてくる速度は、ハードウェアエンジニアにとって注視すべきトレンドです。光学系と放熱設計の小型化が、設置制限の多いホームシアター市場をどう塗り替えるか考察の余地があります。",
+    "sourceUrl": "https://dosyahaber.com/post/xgimi-elfin-flip-4k-brings-triple-laser-projection-under-1-000-17537384594919",
+    "sourceName": "Dosya Haber",
+    "originalImageUrl": "https://media1.dosyahaber.com/images/2026/11/1200/en-market-crash-fears-should-savers-put-a27312.webp",
+    "originalImageArticleUrl": "https://dosyahaber.com/post/xgimi-elfin-flip-4k-brings-triple-laser-projection-under-1-000-17537384594919",
+    "displayDate": "2026-12-06"
+  },
+  "Production Monitor": {
+    "title": "ローカルAI活用が鍵：写真管理ツール「Specio」の衝撃",
+    "summary": "Specioは、45万種以上の動物を識別可能なAIを搭載した写真整理アプリです。最大の特徴は、推論処理がすべてローカル（PC内）で完結する点にあり、プライバシー保護とオフライン動作を両立しています。クラウド依存から脱却するAI活用事例として注目です。",
+    "insight": "データが外部サーバーへ送信されないローカル推論モデルは、機密性の高いデータを扱うエンジニアにとって今後のAI実装の重要な指針になります。エッジコンピューティングによる「プライバシー・バイ・デザイン」な設計思想を学ぶ良い事例と言えるでしょう。",
+    "sourceUrl": "https://www.provideocoalition.com/specio-using-ai-to-organize-your-library-of-photos/",
+    "sourceName": "ProVideo Coalition",
+    "originalImageUrl": "https://www.provideocoalition.com/wp-content/uploads/specio001-1024x538.jpg",
+    "originalImageArticleUrl": "https://www.provideocoalition.com/specio-using-ai-to-organize-your-library-of-photos/",
+    "displayDate": "2026-12-06"
+  },
+  "Camera Control": {
+    "title": "旧型Sony機に新たな息吹を：ファームウェアとフィルムスタイル",
+    "summary": "SonyのA6000やA6400といった旧世代モデルに、独自の「vibecoded」フィルムスタイルを適用するプロジェクトが話題です。ハードウェアの性能制限がある中でも、ソフトウェアの力で現代的な質感や撮影体験を再構築するアプローチは、古いプロダクトを長寿化させる好例と言えます。",
+    "insight": "レガシーなデバイスに対し、カスタマイズ可能なパラメータを注入する手法は、カメラ業界に限らずエンジニアにとって興味深い取り組みです。ハードウェアの買い替えを促すだけでなく、ソフトウェアによる機能拡張で既存ユーザーのエンゲージメントを高めるUX設計の重要性が再認識されます。",
+    "sourceUrl": "https://www.sonyalpharumors.com/new-sony-vibecoded-filmstyles-on-the-sony-a6000-and-a6400/",
+    "sourceName": "sonyalpharumors",
+    "originalImageUrl": "https://www.sonyalpharumors.com/wp-content/uploads/2026/02/300%D1%85600.jpg",
+    "originalImageArticleUrl": "https://www.sonyalpharumors.com/new-sony-vibecoded-filmstyles-on-the-sony-a6000-and-a6400/",
+    "displayDate": "2026-12-06"
+  }
+}
