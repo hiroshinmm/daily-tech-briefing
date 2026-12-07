@@ -1,0 +1,102 @@
+{
+  "SRD / XR": {
+    "title": "スマートグラスEven G2、AIエージェントの柔軟な選択に対応",
+    "summary": "スマートグラス「Even G2」がバージョン2.5.0へアップデート。Grok BotやMuseなど、対話型AIエージェントをユーザー自身で切り替えて利用可能になり、パーソナライズされたアシスト体験が強化されました。",
+    "insight": "デバイス側でバックエンドのAIエンジンを任意に選択できる設計は、ウェアラブルOSにおけるUXの標準となる可能性があります。単一のAIに依存せず、用途に応じてモデルを切り替える構成は、エンジニアにとってAPI抽象化の知見として注目すべき事例です。",
+    "sourceUrl": "https://www.moguravr.com/even-realities-even-g2-v250/",
+    "sourceName": "Mogura VR",
+    "originalImageUrl": "https://assets.moguravr.com/uploads/2026/12/061c88d047c4efd9d177f70eb3a1646b-kix.p09pqn7rv43a-300x167.webp",
+    "originalImageArticleUrl": "https://www.moguravr.com/even-realities-even-g2-v250/",
+    "displayDate": "2026-12-07"
+  },
+  "AI": {
+    "title": "米NSA、AIによる暗号技術開発の制限を検討か",
+    "summary": "米NSA（国家安全保障局）が、AIを活用した暗号解読や暗号技術開発に対する規制を検討しているとの報道がありました。AIの進化に伴い、既存の暗号化方式が突破されるリスクに対する国防上の懸念が高まっています。技術の二面性が改めて浮き彫りとなり、エンジニアにとってもセキュリティ設計のパラダイムシフトを迫られる可能性があります。",
+    "insight": "AIモデルが高度な暗号解読手法を自動生成できるようになれば、現行の公開鍵暗号体系に重大な脆弱性が生まれます。今後は「耐量子計算機暗号（PQC）」の実装だけでなく、AI由来の攻撃に対する防御アーキテクチャの構築が重要になります。",
+    "sourceUrl": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "sourceName": "Reuters",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "displayDate": "2026-12-07"
+  },
+  "TV": {
+    "title": "テレビとスマホが連携！AI防災の実証実験が開始",
+    "summary": "大阪大学と読売テレビが、テレビ放送とスマートフォンをリアルタイムで連携させる新たな防災システムの実証実験を開始しました。AIが地域の状況を分析し、各ユーザーに最適な避難情報を個別に提供することで、従来の放送一律の情報伝達から、よりパーソナライズされた災害対策への進化を目指します。",
+    "insight": "レガシーな放送波と現代のスマホ環境をAIでブリッジするアーキテクチャは、データ連携の低遅延化や信頼性の高いプッシュ通知実装において非常に興味深い事例です。単なる情報発信に留まらず、状況に応じた動的なUI/UXを提供するためのAPI設計や、エッジデバイスでの最適化技術がエンジニア視点での評価ポイントになります。",
+    "sourceUrl": "https://news.ntv.co.jp/n/ytv/category/society/yt44a07531dfb54427997a8c2a3e87d728",
+    "sourceName": "日テレNEWS NNN",
+    "originalImageUrl": "https://image.gallery.play.jp/ytv-news/articles/c7a6349c171141408e48e75c6a4cde92/babd5661-6dd3-4fc7-a4d3-883c46b2f6f0.jpg?w=1200",
+    "originalImageArticleUrl": "https://news.ntv.co.jp/n/ytv/category/society/yt44a07531dfb54427997a8c2a3e87d728",
+    "displayDate": "2026-12-07"
+  },
+  "SONY": {
+    "title": "次世代携帯ゲーム機？Sony「PSP 3」の噂が浮上",
+    "summary": "ソニーが「PSP 3」と目される新型携帯ゲーム機を準備中という噂が海外メディアで報じられました。120Hz駆動のTandem OLEDディスプレイを搭載し、2027年頃の発売が予測されています。公式発表ではありませんが、ポータブルゲーミングPC市場が拡大する中、ハードウェアスペックへの期待が高まっています。",
+    "insight": "120Hz対応のTandem OLED（2層構造有機EL）は、高輝度・高耐久かつ低消費電力が期待できるモバイル機器に最適な技術です。エンジニアの視点では、このディスプレイ技術がハンドヘルド機でどう実装・排熱管理されるか、またゲーム最適化におけるフレームレート制御の最適化手法が注目されます。",
+    "sourceUrl": "https://www.suaralandak.co.id/en/sony-psp3-handheld-tandem-oled",
+    "sourceName": "suaralandak.co.id",
+    "originalImageUrl": null,
+    "originalImageArticleUrl": "https://www.suaralandak.co.id/en/sony-psp3-handheld-tandem-oled",
+    "displayDate": "2026-12-07"
+  },
+  "TCL": {
+    "title": "TCLの新型QD-Mini LEDモニターにAIアップスケーリング搭載",
+    "summary": "TCLがAIアップスケーリングチップを搭載した新型QD-Mini LEDモニターを発表しました。高度な映像処理機能をディスプレイ単体で実装し、画質向上を最適化するトレンドを象徴する製品です。",
+    "insight": "ディスプレイのファームウェアやチップセットへのAI統合が進み、高解像度化だけでなく、低解像度ソースのリアルタイム補正が標準化しています。エンジニアとしては、ハードウェアレベルのAI処理が描画遅延や熱設計に与える影響、および将来的なファームウェアアップデートによる性能拡張の余地に注目です。",
+    "sourceUrl": "https://www.notebookcheck.net/TCL-launches-new-QD-Mini-LED-monitor-with-built-in-AI-upscaling-chip.1469882.0.html",
+    "sourceName": "Notebookcheck",
+    "originalImageUrl": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/TCL-Thunderbird-32U8B-featured-image.jpg",
+    "originalImageArticleUrl": "https://www.notebookcheck.net/TCL-launches-new-QD-Mini-LED-monitor-with-built-in-AI-upscaling-chip.1469882.0.html",
+    "displayDate": "2026-12-07"
+  },
+  "Projector": {
+    "title": "プロジェクター選びの最前線：最新モデル徹底比較",
+    "summary": "REGZA「RLC-V7S MAX」とXGIMI「HORIZON 30 Pro」の比較記事が話題です。4000ルーメン対4800ルーメンという明るさのスペック差や、ホームシアター環境における最適な選択基準についてエンジニア視点で議論を呼んでいます。",
+    "insight": "高輝度化が進むプロジェクター市場において、単なるルーメン数だけでなく、投写方式やソフトウェア（Google TV連携など）の使い勝手が製品価値を左右する時代になっています。画質評価における動的レンジや色再現性の数値化、環境光への適応アルゴリズムは、映像処理技術に関わるエンジニアにとって興味深い領域です。",
+    "sourceUrl": "https://internetcom.jp/211553/regza-rlc-v7s-max-vs-xgimi-horizon-30-pro",
+    "sourceName": "インターネットコム",
+    "originalImageUrl": "https://image.internetcom.jp/upload/20261204/images/thumb_regza_vs_xgimi.jpg",
+    "originalImageArticleUrl": "https://internetcom.jp/211553/regza-rlc-v7s-max-vs-xgimi-horizon-30-pro",
+    "displayDate": "2026-12-07"
+  },
+  "Production Monitor": {
+    "title": "2026年カメラレンタル動向：勢力図に変化",
+    "summary": "Lensrentalsが発表した2026年のレンタルランキングで、Canon RFレンズが初めてSony Eマウントのレンタル数を上回りました。また、コンパクトカメラの需要が前年比約25%増と急伸しており、映画用カメラではSony FX3が唯一トップ20にランクインするという市場の変化が明らかになりました。",
+    "insight": "機材トレンドの変化は、映像制作エンジニアにとってもワークフローの適応において重要な指標となります。特定のメーカーへの依存から、RFマウントのような次世代規格への移行や、軽量・コンパクトな機材へのシフトを考慮したシステム構築が求められています。",
+    "sourceUrl": "https://www.cined.com/lensrentals-most-rented-gear-of-2026-canon-rf-overtakes-sony-e-mount-for-the-first-time-fx3-only-cine-camera-in-the-top-20/",
+    "sourceName": "CineD",
+    "originalImageUrl": "https://www.cined.com/content/uploads/2026/12/lensrentals-top-gear-2026-canon-rf-24-70mm-featured-16x9-1-300x169.jpg",
+    "originalImageArticleUrl": "https://www.cined.com/lensrentals-most-rented-gear-of-2026-canon-rf-overtakes-sony-e-mount-for-the-first-time-fx3-only-cine-camera-in-the-top-20/",
+    "displayDate": "2026-12-07"
+  },
+  "Gaming Monitor": {
+    "title": "「続ポートピア」がSwitch2でマウス操作に対応！",
+    "summary": "名作ADV「ポートピア連続殺人事件」の続編が発売予定。本作のパッケージ版にはオリジナル版も同梱され、Switch2版では当時の操作を再現するだけでなく、マウスによる直感的なインターフェース操作に対応している点が注目されています。",
+    "insight": "レガシータイトルのリメイク・移植において、ハードウェアの入力デバイスの進化（マウス入力）をどう取り入れるかは、UI/UX設計の観点から非常に興味深いトピックです。特に当時のコマンド型UIを現代のポインティングデバイスへ最適化する際の設計手法は、技術的にも参考になります。",
+    "sourceUrl": "https://www.4gamer.net/games/041/G104110/20261204066/",
+    "sourceName": "4Gamer.net − 最新記事",
+    "originalImageUrl": "https://www.4gamer.net/games/041/G104110/20261204066/SS/001.jpg",
+    "originalImageArticleUrl": "https://www.4gamer.net/games/041/G104110/20261204066/",
+    "displayDate": "2026-12-07"
+  },
+  "LED Wall Display": {
+    "title": "プロジェクションマッピングの進化とUX設計",
+    "summary": "Evel Knievel Experienceでは、最新のレーザープロジェクターと精巧なマッピング技術を組み合わせ、静的な展示を没入型体験へと変貌させています。特に凹凸面への精密な投影や短焦点レンズの活用が、物語性を高める鍵となっています。",
+    "insight": "物理的な造形物と光の演出を融合させるには、投影面のキャリブレーション精度と輝度のバランス設計が重要です。エンジニア視点では、単なるコンテンツ表示に留まらず、短焦点光学技術を活用した空間演出のUX最適化に注目すべきでしょう。",
+    "sourceUrl": "https://www.digitalsignagetoday.com/news/evel-knievel-experience-taps-epson-projectors-to-illustrate-daredevil-achievements/",
+    "sourceName": "Digital Signage Today",
+    "originalImageUrl": "https://nmgprod.s3.amazonaws.com/media/file/25/60/9762a114f5f4013b27207ffb523f/cover_image__Amci0leZ__evil_3.jpg.360x190_q85_crop_upscale.webp",
+    "originalImageArticleUrl": "https://www.digitalsignagetoday.com/news/evel-knievel-experience-taps-epson-projectors-to-illustrate-daredevil-achievements/",
+    "displayDate": "2026-12-07"
+  },
+  "Camera Control": {
+    "title": "史上最大規模「CP+2027」の事前登録開始",
+    "summary": "カメラ映像機器工業会（CIPA）は、2027年開催の「CP+2027」の来場事前登録を開始した。出展社数は138社・1,000小間を超え、史上最大規模での開催となる。今回は写真誕生200周年を記念した特別企画も予定されており、業界の最新トレンドや技術動向を俯瞰する貴重な場となりそうだ。",
+    "insight": "カメラ業界の展示会は単なる製品発表の場ではなく、イメージング技術とAI統合がどこまで進化しているかを確認する絶好の機会です。エンジニア視点では、ハードウェアとソフトウェアが融合した次世代のワークフローソリューションに注目すべきでしょう。",
+    "sourceUrl": "https://dc.watch.impress.co.jp/docs/news/2162399.html",
+    "sourceName": "デジカメ Watch",
+    "originalImageUrl": "https://dc.watch.impress.co.jp/img/dcw/list/2162/399/01.jpg",
+    "originalImageArticleUrl": "https://dc.watch.impress.co.jp/docs/news/2162399.html",
+    "displayDate": "2026-12-07"
+  }
+}
