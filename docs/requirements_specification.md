@@ -40,7 +40,7 @@
 
 ### 3.4 運用・通知
 - **GitHub Actions**:
-  - `cron: '0 23 * * *'` (JST 8:00 AM) に毎日実行。
+  - 毎日午前8時（JST）の定期実行は一時停止中。手動実行が可能。
   - Secrets管理: `GEMINI_API_KEY`, `GMAIL_USER`, `GMAIL_PASS` 等。
 - **メール配信**: 
     - メーラーでのレンダリングを考慮した安全な構成。

@@ -107,8 +107,8 @@
 
 ## 5. インフラ・自動化 (CI/CD)
 - **GitHub Actions**:
-    - スケジュール: 毎日 23:00 UTC (日本時間 8:00 AM)。
-    - トリガー: `schedule` および `workflow_dispatch`（手動実行）。
+    - 毎日午前8時（JST）の定期実行は一時停止中。
+    - トリガーは `workflow_dispatch`（手動実行）。
     - 依存関係インストール: `npm ci`（決定論的ビルド）。
     - 環境変数: `GEMINI_API_KEY`, `GMAIL_USER`, `GMAIL_PASS` 等。
 - **セキュリティ**: APIキーやパスワードは GitHub Secrets で管理。
